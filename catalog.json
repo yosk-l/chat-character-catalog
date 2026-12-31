@@ -1,5 +1,389 @@
 {
  "catalog": 1,
- "updated": "2026-12-31T13:34:20Z",
- "characters": []
+ "updated": "2026-12-31T14:23:54Z",
+ "characters": [
+  {
+   "id": "fairy",
+   "name": "妖精",
+   "revision": 4,
+   "spec": 2,
+   "added": "2026-12-31",
+   "min_extension": "0.9.0",
+   "width": 520,
+   "height": 771,
+   "lines": {
+    "done": [
+     "お待たせ！ お返事、できあがったよ♪",
+     "はいっ、できたよ！ 花びらみたいにふわっとね",
+     "お返事、そっと届けにきたよ"
+    ],
+    "proud": [
+     "えへへ、きれいなコードが咲いたよ！",
+     "見て見て、自信作のコードだよ♪"
+    ],
+    "sad": [
+     "うまく伝わったかなぁ…",
+     "ちょっぴり自信ないかも…"
+    ],
+    "news": [
+     "わぁ、新しいお友だちが来たよ♪",
+     "新しい仲間が、ふわっと遊びに来たよ！"
+    ]
+   },
+   "base": "characters/fairy/4/",
+   "files": {
+    "face-happy.png": "d1452fafa10c949ee7b188e2989659d25adbfa8f1c2d13c405b3af5f44eb06d6",
+    "face-idle.png": "48256a93d9c55ede4975b1cb3d6be01ca975896825f8cc9b02ee743fd224b7f2",
+    "face-proud.png": "2e59c4b3c0ed6c3b0f235e7a1f9c914c32549d4afea743e5cb4fef0359741145",
+    "face-sad.png": "8d8ba68952a7cdce4470183372e9376b90d2175ae3217902dd212295c6f8e079",
+    "happy.webp": "92ffeeefa74890aeb6141bea251ff8a75777d8d19b7b07935ec21df683ca81fa",
+    "idle-blink.webp": "6ed3c9d7d610e77b09be259a0c79f4f07073fd104a21c8ff7b5a7a07251407cd",
+    "idle.webp": "4893d7a05d914aa2f6708954d0af9c21692e1a8468c93b573a6076eefe099916",
+    "proud-blink.webp": "5f31145d2064d1a5754b95ae0c556364d3f3cf99a0f7a6210c3f55bf3483bbd3",
+    "proud.webp": "5c0e1d02565b1b0464d9e865d43ad6f87c90348063afe4058732ac0c199b5e04",
+    "sad-blink.webp": "0c01b1b8c4e6192cc4da3ca81cd3fb15e20c1375b8a2fa94578de739c2bc4a55",
+    "sad.webp": "eeec8977c31ebdbf9c386f272ff072cdd86f68aa7d4e87388552efcb0db7681c",
+    "think-dots-blink.webp": "180f96092d59029af1fd334d88cec6f279def0719c5fbd89d1e7679e672a97c5",
+    "think-dots.webp": "fd67b08c071bd5f4c6d7d24435297988f4b408add16442e8d677168f2481de70",
+    "think-q-blink.webp": "22aed0b72259ecfee6d01ed9ec11b417f79974fa2cb271933b42d7cb0167988e",
+    "think-q.webp": "5e15287c41de440ec7ee015eab789a45f7d4651f8a3eb2d3c96ffd23fee8bc6b"
+   },
+   "size": 948101
+  },
+  {
+   "id": "knight",
+   "name": "騎士",
+   "revision": 6,
+   "spec": 2,
+   "added": "2026-12-31",
+   "min_extension": "0.9.0",
+   "width": 520,
+   "height": 744,
+   "lines": {
+    "done": [
+     "お待たせしました！任務完了です！",
+     "お返事、ただいま仕上がりました！",
+     "できました！ご確認をお願いします！"
+    ],
+    "proud": [
+     "渾身のコード、仕上がりました！",
+     "コードの守りも万全です！"
+    ],
+    "sad": [
+     "お役に立てたでしょうか…",
+     "うまくお伝えできたでしょうか…"
+    ],
+    "news": [
+     "ご報告です！新たな仲間が着任しました！",
+     "頼もしい仲間が加わりました！"
+    ]
+   },
+   "base": "characters/knight/6/",
+   "files": {
+    "face-happy.png": "2d04587069adacca13c2ed4fc7cd2bd7428e94c38f2d1b566245cf1ec0f5c209",
+    "face-idle.png": "047589d7665c888f5f5cccdf93b3d631bc0886e127477c9a65c8bf7ede9dca40",
+    "face-proud.png": "00af51d9b30ac7f76fb30ab2768a11bd244042e4df9d1d7e201ddeff39c36ccf",
+    "face-sad.png": "56b73cd07d4201e4fa1f83f853c9b42f7ffa5b263a1fa23e8e8de27c4f1e17db",
+    "happy.webp": "dd0f086287326d7b0b1505c9c5e5907a65d78fddd121425a5eabd316ab22ea53",
+    "idle-blink.webp": "19cf702419f1aa0417f3214fa4c18d36f021627c43728ad6964088259e1c64bf",
+    "idle.webp": "af09cb9f833cdf7b41bbd7d912ef23467000bfd2d81a3dc8ecb063b04dd33078",
+    "proud-blink.webp": "2f04784900353947e36f11cafa1f9a823acbbc311f598d2b1a5f988b70b90af9",
+    "proud.webp": "b7666669965fda59f19d47c1c2706833738f1a8df6349a726e22ffac1fa69dc5",
+    "sad-blink.webp": "da51e8b7a7710f17adb98ebb5eeb02107e7f21de1001fdb6a121cef6fa595d59",
+    "sad.webp": "e8ec933c11d563a03822154eb9209f7632681ff62544ab3bcfbfe979ffdc9c1f",
+    "think-dots-blink.webp": "9b9b9334d51a8ac1921cd0fd3d8e7d6ab7120ce1401dbbeb0e964b724cc7434a",
+    "think-dots.webp": "69fc8521d332fdd1d652a20525d5bad28cee06a6d5bc211adee74df7d7c503b1",
+    "think-q-blink.webp": "b222bdcb58fd416e18705a63ca063efbf3a832e7f7e071dade3db2c1760d5f36",
+    "think-q.webp": "499223f9f5ac5222c55281ad4c0039d2b65565b364dbf582a37aa8ac77be8ed0"
+   },
+   "size": 993133
+  },
+  {
+   "id": "miko",
+   "name": "巫女",
+   "revision": 4,
+   "spec": 2,
+   "added": "2026-12-31",
+   "min_extension": "0.9.0",
+   "width": 520,
+   "height": 792,
+   "lines": {
+    "done": [
+     "お待たせいたしました。お返事が整いました",
+     "はい、できあがりましたよ",
+     "心を込めてお答えしました"
+    ],
+    "proud": [
+     "ふふっ、よいコードが書けました！",
+     "会心のコードです。ご利益ありますように"
+    ],
+    "sad": [
+     "うまくお伝えできたでしょうか…",
+     "少し、自信がありません…"
+    ],
+    "news": [
+     "新しいご縁がありましたよ",
+     "新しい仲間が参りました。よきご縁を"
+    ]
+   },
+   "base": "characters/miko/4/",
+   "files": {
+    "face-happy.png": "f8f94740eb0fd7b7aca2f5d7343d3c85b42efd6491f4be5996db98ea29ba3f42",
+    "face-idle.png": "5c6c737b967abc3f444530b6cb8f1474e88f880be22384743023d0d3f3355346",
+    "face-proud.png": "d09f2e226e8a9768faf7cd0aaeaef1e4ed28314af10221e7eaab6df77bebabbb",
+    "face-sad.png": "85fc571c30e29f58f839908b8f0ad97bdf7b53a7e667e16b61e3835d60e1b23d",
+    "happy.webp": "51f908304c6d9f87b799e778fd1aaf4c16cd14da2947bb940f66ef7acc5bcef0",
+    "idle-blink.webp": "b5588266a8abe19bb98efc6639367e6727be778a3699f06f500723e533398be7",
+    "idle.webp": "d0df8655f75d9f26905b29ffe700ca4ca191191f1186c450f8437990587b6add",
+    "proud-blink.webp": "a1cc5afc87a3656ef502c23247b66d6e40ee847b5ffda10cd154e9480d28cd9e",
+    "proud.webp": "33bc9d3635e1ab14ceb2caf45e9e5a7205e7e81335bb11b23c9f2728519e48b4",
+    "sad-blink.webp": "aa1eb1c58e0b3dd1838dd442c273b1906055f1493f37f6d1c76bd515ce6b9499",
+    "sad.webp": "82519663011f4d93c8502d41c13cee7b561c6ca7b0d61795eb2a587262dbb792",
+    "think-dots-blink.webp": "09dd110539f89e5086cb9481cc5e1b59b1c1545ed2956c8891345bb25e8e0231",
+    "think-dots.webp": "1ff930b29b63c701ab10ea2d7e5ebab92a594ba984fcd6b0640a5e021e6f8af3",
+    "think-q-blink.webp": "ae412b440efda883b8b60c2a01a830147692ec632f3a666aa4e8cafa7fa40997",
+    "think-q.webp": "1483119556fac5802d6a66d8e183395d69e2964d67c9902fb0d4012d6ad3edbd"
+   },
+   "size": 891824
+  },
+  {
+   "id": "nun",
+   "name": "シスター",
+   "revision": 2,
+   "spec": 2,
+   "added": "2026-12-31",
+   "min_extension": "0.9.0",
+   "width": 520,
+   "height": 848,
+   "lines": {
+    "done": [
+     "お待たせしました。お答えしますね",
+     "はい、心を込めてお答えしました",
+     "お返事がまとまりました。どうぞ"
+    ],
+    "proud": [
+     "ふふ、よいコードが書けましたよ",
+     "自信のあるコードです。お役に立てますように"
+    ],
+    "sad": [
+     "うまくお伝えできたでしょうか…",
+     "少し、自信がありません…"
+    ],
+    "news": [
+     "新しい友人が来てくれましたよ",
+     "すてきな出会いがありましたよ"
+    ]
+   },
+   "base": "characters/nun/2/",
+   "files": {
+    "face-happy.png": "d0e5b729be0637e37d08669010a01a33b3eef5a798bb071bc07751e87ef29e61",
+    "face-idle.png": "aac39a5ceae419b2df09dc1d6e0250ee101228b59d6080c153e91ccda5246b6e",
+    "face-proud.png": "d9a27ce819fa30f39bdb2f0e18bf94a953f778449f17c051d56cbe5221160d4f",
+    "face-sad.png": "4c761c4ed7254037c4f2646dc1a8e49ab9fc0f20f9bd1c3bfd0d9d48e29b9d6a",
+    "happy.webp": "b10f309865e6ade6c269f03af02f964ebc622a5743aa41eb9823884066cd00bf",
+    "idle-blink.webp": "79b2d74b940e9aba3a3d1e021e5f93b1dedba4d1e2bcf34faf8dd0ba1ce13eb4",
+    "idle.webp": "61f80f8f44fec63c93ce940322368facd04a843e6b46058553aa777c7f41ea77",
+    "proud-blink.webp": "dde03aa31be90e7903d670db2cee13c60b055271f8b513f1dbddec85d098c208",
+    "proud.webp": "639f370af0261946d89c1e362f44c0e9d1012283481cdd8e30831d4793914c55",
+    "sad-blink.webp": "a515d9554858e449d51aa6bdf5a3f674ad0e5565c81d9b24b078c75d8bf3bf37",
+    "sad.webp": "965da80c545aab174c405566481c9c7147de8f6743fe54e17e996a53adee0062",
+    "think-dots-blink.webp": "ca4b4efe5ce68547781b1843d5c9e5e6655ef4f3fc2a06d0cfbfe0699fe0391a",
+    "think-dots.webp": "ac80bcefe3656e05de66c3297abc711fe5c01eee9aff3a9036182366c293e0eb",
+    "think-q-blink.webp": "257ae36b86ccd9a2b63abe1fb6d67992ed4da0b3c6e6aef62b29d7378299411e",
+    "think-q.webp": "2eddfd498a0b752e74fc1e4123c436710b8f2bc5c9341ded5d9a02f629aa5bd2"
+   },
+   "size": 789079
+  },
+  {
+   "id": "nurse",
+   "name": "ナース",
+   "revision": 2,
+   "spec": 2,
+   "added": "2026-12-31",
+   "min_extension": "0.9.0",
+   "width": 520,
+   "height": 757,
+   "lines": {
+    "done": [
+     "お待たせしました！ お返事できましたよ",
+     "はーい、お返事の準備ができました！",
+     "しっかり確かめて、お答えしましたよ"
+    ],
+    "proud": [
+     "ばっちりなコードです！ 自信ありますよ",
+     "診断結果、とっても元気なコードです！"
+    ],
+    "sad": [
+     "うまくお伝えできたでしょうか…",
+     "ちょっと自信がないかもです…"
+    ],
+    "news": [
+     "はーい、新しいお友達が来ましたよ！",
+     "新しいお友達、元気いっぱいですよ！"
+    ]
+   },
+   "base": "characters/nurse/2/",
+   "files": {
+    "face-happy.png": "0e40601b3ede048c796173b03e013eab5d005c14e838875cbd8a9e315aeefdaa",
+    "face-idle.png": "c26b9b062bf3285176a0e56c5f0cdbae33a27192b2996e8eba79a4b71288783d",
+    "face-proud.png": "830955d730661f2cbe5f54b97dee09959d7532a457f91d3f0d94642f37d29d30",
+    "face-sad.png": "4fa410d3e2e3ae152dd435c603ff0190a666ffb1dd12d74480c2f78969af01e9",
+    "happy.webp": "83fa60e9b11b264050b32dd4818e2d8aec687b83638ebe1070af02447d0b17a3",
+    "idle-blink.webp": "610f220e78b2e40f6fdce16ad3687b40166b5c2382cd64a3298d6e8f0ac4b6cd",
+    "idle.webp": "c373d0504b27da7a96ae1cf5e542442d5d8504574c92150c0da3b4d9c2ccd351",
+    "proud-blink.webp": "09a4d0e8dbf7ee23dadcd514e6c448da33facd3d10b393141b0b6f0c6a397e00",
+    "proud.webp": "f8a832b1167454c534e01171f638a88cbdbecfb313b5909c19cc290d2d4e3bba",
+    "sad-blink.webp": "57f3099f5b2749c6dd4b431258ad506e90511ae1cc787d051974f0e3cff558b4",
+    "sad.webp": "3f120437a0aedc7cd81e97a3881745972e9f984d804429192cc21545fdf771d6",
+    "think-dots-blink.webp": "910f23579afe710bd13df84a293882de6fb3f34e73da4b7d83d4416eecbefcd8",
+    "think-dots.webp": "be801d1ede4a3eaa586833dd2bd5961bd18d0c31c4990639c80310ec47fe5e5a",
+    "think-q-blink.webp": "545491243d57c149645350eb44fbfd7e9f252c437e2545726a5715b998c66ed2",
+    "think-q.webp": "c19d8acd6a4abca94979c6f58395fbc0d322cfb11f5e948e49db5d3a7699c561"
+   },
+   "size": 703894
+  },
+  {
+   "id": "samurai",
+   "name": "侍",
+   "revision": 2,
+   "spec": 2,
+   "added": "2026-12-31",
+   "min_extension": "0.9.0",
+   "width": 520,
+   "height": 770,
+   "lines": {
+    "done": [
+     "待たせたな。返答、しかと仕上げた",
+     "うむ、答えが出たぞ",
+     "返答を整えた。とくと見てくれ"
+    ],
+    "proud": [
+     "見事なコードが書けたぞ",
+     "会心の一太刀、いや、会心のコードだ"
+    ],
+    "sad": [
+     "うまく伝わったであろうか…",
+     "此度は、少々心もとない…"
+    ],
+    "news": [
+     "新たな仲間が参ったぞ",
+     "頼もしき仲間が加わったようだ"
+    ]
+   },
+   "base": "characters/samurai/2/",
+   "files": {
+    "face-happy.png": "cc8831bf964c9ce26d38732c2c37b06c498198f5b9df8fdee5ed112e7ac392de",
+    "face-idle.png": "bfc0df5c7e5f95fff324b42fda655aadc2d5183fb159025cdba645946d675259",
+    "face-proud.png": "599867da7439535a924cbbe49d07988f781427dfdc2754c2296d4cf1d905ecc0",
+    "face-sad.png": "d43ad261c30d7cef5d1d06bbf1a3f8a6d01d1838cbedf82b6cdb9a8844f845ae",
+    "happy.webp": "56491795f4793685af1e8168217180dc00c4c373cacf77131f7ea1b1109c02f0",
+    "idle-blink.webp": "fa2ffac305b72266ba7d2c43bec59097953f96d866c2f0d80e0ea079fece28ca",
+    "idle.webp": "2cff8a1c78fb26004ae401dcd893f984c931b9c26ca7fd81349517699f451257",
+    "proud-blink.webp": "6dcffe3005fd2f5de279a7b925f2a59581aee8bd2a184fef7f081dcc879d3705",
+    "proud.webp": "7c7bbe104ae2a82b51f808409496daf1b3c9d16c4c9e17b78b7288409cd51a31",
+    "sad-blink.webp": "81a6812797c689c3e52c5078ac4be18965ad34ec45efa5096fed57242d010d5c",
+    "sad.webp": "4f5706184ca566ce617fa947e4553040f76d58ab308c4b19158d4a8a24bb08b7",
+    "think-dots-blink.webp": "53b3c45a6669edf64631390abdb2873c413c35ee13c10dcfdd43563aba131c98",
+    "think-dots.webp": "f614bb3a34cc4f56cd702c0945de4ccfd67c945410f84a0a8f57480c00f9b1b7",
+    "think-q-blink.webp": "84c7809e2ac4f1e7a11fc947d3aff0fbd515892b977596d4ac3b610578fc3142",
+    "think-q.webp": "61446de281f9dbec891b480b230a6a6cd99815c4789185a807689c2cfbbce9bf"
+   },
+   "size": 812077
+  },
+  {
+   "id": "witch",
+   "name": "魔女",
+   "revision": 4,
+   "spec": 2,
+   "added": "2026-12-31",
+   "min_extension": "0.9.0",
+   "width": 520,
+   "height": 764,
+   "lines": {
+    "done": [
+     "はいはい、お返事ができましたよ",
+     "お待たせしたねぇ。できあがりですよ",
+     "ほら、ちょいと魔法をかけておきましたよ"
+    ],
+    "proud": [
+     "ふふん、いいコードが煮えましたよ",
+     "年の功ってやつですよ、ほっほっ"
+    ],
+    "sad": [
+     "あらまぁ、うまく伝わったかしらねぇ…",
+     "ちょいと煮詰めすぎたかしら…"
+    ],
+    "news": [
+     "あらまぁ、新しいお仲間が来ましたよ",
+     "水晶玉に新しい顔が映りましたよ"
+    ]
+   },
+   "base": "characters/witch/4/",
+   "files": {
+    "face-happy.png": "1aa91c08f6ce7c401903e5325e31d9cf3bbf286c9839df57d3426395959d6181",
+    "face-idle.png": "4445515fe47cadeb2a1493e86cd0f53bfa4d622a250b18330d3629e5485b0c93",
+    "face-proud.png": "e68792a73481e93cf127a1d2854cb61f4cb97348ce5798d5b451b96acc1d060b",
+    "face-sad.png": "a6ab122e5fca240a274a80ac0822e745d4e48ef79041e3443f988347d060e38d",
+    "happy.webp": "3087acaab60c140e37ecaeca3130ab40985d85e0d1964ae3793aba58d89efdcd",
+    "idle-blink.webp": "55717703acdfed4df3a8cb09535a6f95def5fd8588dd80d4fc379cd22b849a8e",
+    "idle.webp": "8b210803db718cfb071efd755fed6399bbc6fec5adc9ee4b3ec15741c8d16d44",
+    "proud-blink.webp": "b007056249827500cfb084b70550d91b630df29d17aeb7d7912fa358c3a81bd1",
+    "proud.webp": "1846944de343ee9dd81b2367523f6b8316e18c751c81cb1d435f7cd7641978d3",
+    "sad-blink.webp": "d8c28c3fc677388f8fdf9d76d80307f4765cf3bb99107389aba0d2509c60c048",
+    "sad.webp": "da6f7374648486824f393e0d557889877b0e432a3ae9a56421cfca9c005d324c",
+    "think-dots-blink.webp": "b01abd78b745ddfdc0bb994631153bd160627425ea3e32bd8a31d57f59fd08bd",
+    "think-dots.webp": "9e7defb96de693dd7e16437282dbe7f9c195c338c1a475a2bc5dea70d505d3ad",
+    "think-q-blink.webp": "b897b998ed6b75024f3b106d5aba86ff2c23696e5a35b5001fa1004b5445e3d0",
+    "think-q.webp": "4daac04f1bab19123b6a657034ba7363572fb76449bbc4c7ab81bcf76c46ae65"
+   },
+   "size": 874581
+  },
+  {
+   "id": "wolf",
+   "name": "オオカミ",
+   "revision": 3,
+   "spec": 2,
+   "added": "2026-12-31",
+   "min_extension": "0.9.0",
+   "width": 520,
+   "height": 758,
+   "lines": {
+    "done": [
+     "お待たせ！ 答えをくわえて持ってきたよ！",
+     "できたよ！ ちゃんと嗅ぎ分けてきたんだ",
+     "見つけてきたよ！ 読んでみてね"
+    ],
+    "proud": [
+     "コード、うまく書けたよ！ ほめてほめて！",
+     "ふふん、いい感じのコードでしょ？"
+    ],
+    "sad": [
+     "うまく伝わったかな…くぅん",
+     "ちょっと迷子になっちゃったかも…"
+    ],
+    "news": [
+     "新しい仲間の足音がするよ！",
+     "わおーん！新しい仲間が来たよ！"
+    ]
+   },
+   "base": "characters/wolf/3/",
+   "files": {
+    "face-happy.png": "968d1e2c32779ba10d610523a0c6e2f2538508fdb59e938fe14259abc0c4f304",
+    "face-idle.png": "6430cdd7b8713cb8de987b165aab9d809d3631389e0ed14f431e7a621e21d6a4",
+    "face-proud.png": "f93033f38e8a6aba1243eef007b7d2a6cde0d53a6b3a556886e86747dde4d1b9",
+    "face-sad.png": "e0de983bc63a30f7d356826db5e20ef436aaa2b0c599b9ed4eea66951e9f9277",
+    "happy.webp": "262ef4226b40a471e9257f6c29963e351b66af2b98b0f90d4dac91e4870c7b60",
+    "idle-blink.webp": "a7228c6002a881e6fde6c0d97d0df2e6ab1f48125b3487bd1dbb26ba0d614f2f",
+    "idle.webp": "cc8c8831d274fbb714ba134f79edae9dd126e45ee8b718d6a16b86a971bb1bfa",
+    "proud.webp": "63900a6299d3749668218149a9021b45f89b70cd4112d371f2f990b161bf5e4e",
+    "sad-blink.webp": "9dec093336f7c81f40a429fa42f4ad2264f392f8afdf6459c51003abc387f6c8",
+    "sad.webp": "fc8e3f3ac8cf9ffce32ffd0eced14697ce63fdb136b9a800011c22ddd20d62f1",
+    "think-dots-blink.webp": "3169b34c224a554c62dcdde85880f8498da01e47e237764d920292af09b840ae",
+    "think-dots.webp": "d81641c79c4402037026fb7bf8fa5591f8f525ea6749577a0439ede1399b9afb",
+    "think-q-blink.webp": "d3339f55b48fa1343cf2873063a68c350f76afdba0a18796eb642e8cbf04c0d8",
+    "think-q.webp": "856e57ec47ddb0cbc52507c61b96ecc71fdd5ee7c48dd6cadbb15c07b166e894"
+   },
+   "size": 611507
+  }
+ ]
 }
