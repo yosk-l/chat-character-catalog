@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>チャットのメイドさん</title>
+<style>
+  body { font-family: system-ui, "Noto Sans JP", sans-serif; color: #3a2f33; background: #fff7f9; line-height: 1.8; margin: 0; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 26px; } h2 { font-size: 18px; margin-top: 28px; }
+  .chars { display: flex; flex-wrap: wrap; gap: 12px; padding: 0; list-style: none; }
+  .chars li { text-align: center; font-size: 13px; width: 84px; }
+  .chars img { width: 72px; height: 72px; border-radius: 50%; background: #fde7ee; }
+</style>
+</head>
+<body>
+<main>
+<h1>チャットのメイドさん</h1>
+<p>ChatGPT・Claude・Gemini のチャット画面に常駐して、AIの状態に合わせて表情を変えるキャラクターの Chrome 拡張機能です。</p>
+<h2>配信中のキャラクター</h2>
+<p>拡張機能の設定画面「キャラクターを入手する」から入手できます。</p>
+<ul class="chars" id="chars"></ul>
+<p><a href="privacy.html">プライバシーポリシー</a></p>
+</main>
+<script>
+  // 一覧（catalog.json）から、配信中のキャラの顔と名前を並べる
+  fetch('catalog.json').then((r) => r.json()).then((c) => {
+    const ul = document.getElementById('chars');
+    if (!c.characters.length) ul.textContent = 'ただいま準備中です。';
+    for (const e of c.characters) {
+      const li = document.createElement('li');
+      const img = document.createElement('img');
+      img.src = e.base + 'face-idle.png';
+      img.alt = '';
+      li.append(img, document.createElement('br'), e.name);
+      ul.appendChild(li);
+    }
+  }).catch(() => {});
+</script>
+</body>
+</html>
