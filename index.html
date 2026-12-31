@@ -3,11 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>チャットのメイドさん</title>
+<title>チャットびと｜Chattobito - AIチャットの回答をキャラクターがお知らせ</title>
 <style>
   body { font-family: system-ui, "Noto Sans JP", sans-serif; color: #3a2f33; background: #fff7f9; line-height: 1.8; margin: 0; }
   main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
-  h1 { font-size: 26px; } h2 { font-size: 18px; margin-top: 28px; }
+  h1 { font-size: 26px; margin-bottom: 0; } h2 { font-size: 18px; margin-top: 28px; }
+  h1 .en { font-size: 15px; font-weight: normal; color: #8b7a80; margin-left: 10px; }
+  .sub { margin-top: 4px; color: #8b7a80; }
   .chars { display: flex; flex-wrap: wrap; gap: 12px; padding: 0; list-style: none; }
   .chars li { text-align: center; font-size: 13px; width: 84px; }
   .chars img { width: 72px; height: 72px; border-radius: 50%; background: #fde7ee; }
@@ -15,8 +17,9 @@
 </head>
 <body>
 <main>
-<h1>チャットのメイドさん</h1>
-<p>ChatGPT・Claude・Gemini のチャット画面に常駐して、AIの状態に合わせて表情を変えるキャラクターの Chrome 拡張機能です。</p>
+<h1>チャットびと<span class="en">Chattobito</span></h1>
+<p class="sub">AIチャットの回答をキャラクターがお知らせ</p>
+<p>ChatGPT・Claude・Gemini のチャット画面に住むキャラクターが、AIの様子に合わせて表情を変え、回答ができたらお知らせする Chrome 拡張機能です。チャットの内容を外に送ることはありません。</p>
 <h2>配信中のキャラクター</h2>
 <p>拡張機能の設定画面「キャラクターを入手する」から入手できます。</p>
 <ul class="chars" id="chars"></ul>
