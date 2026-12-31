@@ -3,13 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>チャットびと｜Chattobito - AIチャットの回答をキャラクターがお知らせ</title>
+<title>チャットびと｜Chattobito - AIチャットの回答をキャラクターがお知らせ / Kawaii AI Chat Avatar &amp; Notifier</title>
 <style>
   body { font-family: system-ui, "Noto Sans JP", sans-serif; color: #3a2f33; background: #fff7f9; line-height: 1.8; margin: 0; }
   main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
   h1 { font-size: 26px; margin-bottom: 0; } h2 { font-size: 18px; margin-top: 28px; }
   h1 .en { font-size: 15px; font-weight: normal; color: #8b7a80; margin-left: 10px; }
   .sub { margin-top: 4px; color: #8b7a80; }
+  .chars .en { color: #8b7a80; font-size: 12px; }
   .chars { display: flex; flex-wrap: wrap; gap: 12px; padding: 0; list-style: none; }
   .chars li { text-align: center; font-size: 13px; width: 84px; }
   .chars img { width: 72px; height: 72px; border-radius: 50%; background: #fde7ee; }
@@ -18,24 +19,33 @@
 <body>
 <main>
 <h1>チャットびと<span class="en">Chattobito</span></h1>
-<p class="sub">AIチャットの回答をキャラクターがお知らせ</p>
+<p class="sub">AIチャットの回答をキャラクターがお知らせ <span lang="en">/ Kawaii AI Chat Avatar &amp; Notifier</span></p>
 <p>ChatGPT・Claude・Gemini のチャット画面に住むキャラクターが、AIの様子に合わせて表情を変え、回答ができたらお知らせする Chrome 拡張機能です。チャットの内容を外に送ることはありません。</p>
-<h2>配信中のキャラクター</h2>
-<p>拡張機能の設定画面「キャラクターを入手する」から入手できます。</p>
+<p lang="en">A Chrome extension that puts a character on the ChatGPT, Claude, and Gemini chat pages. It changes its expression with the AI&#x27;s mood and lets you know when an answer is ready. Your chats are never sent anywhere.</p>
+<h2>配信中のキャラクター <span lang="en">/ Available characters</span></h2>
+<p>拡張機能の設定画面「キャラクターを入手する」から入手できます。<br><span lang="en">Get them from &quot;Get more characters&quot; in the extension&#x27;s Settings.</span></p>
 <ul class="chars" id="chars"></ul>
-<p><a href="privacy.html">プライバシーポリシー</a></p>
+<p><a href="privacy.html">プライバシーポリシー</a> / <a href="privacy.html#en">Privacy Policy</a></p>
 </main>
 <script>
   // 一覧（catalog.json）から、配信中のキャラの顔と名前を並べる
   fetch('catalog.json').then((r) => r.json()).then((c) => {
     const ul = document.getElementById('chars');
-    if (!c.characters.length) ul.textContent = 'ただいま準備中です。';
+    if (!c.characters.length) ul.textContent = 'ただいま準備中です。 / Coming soon.';
     for (const e of c.characters) {
       const li = document.createElement('li');
       const img = document.createElement('img');
       img.src = e.base + 'face-idle.png';
       img.alt = '';
       li.append(img, document.createElement('br'), e.name);
+      const en = e.i18n && e.i18n.en && e.i18n.en.name;
+      if (en) {
+        const span = document.createElement('span');
+        span.className = 'en';
+        span.lang = 'en';
+        span.textContent = en;
+        li.append(document.createElement('br'), span);
+      }
       ul.appendChild(li);
     }
   }).catch(() => {});
