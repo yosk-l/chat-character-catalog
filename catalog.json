@@ -1,6 +1,6 @@
 {
  "catalog": 1,
- "updated": "2026-12-31T14:23:54Z",
+ "updated": "2026-12-31T14:35:10Z",
  "characters": [
   {
    "id": "fairy",
@@ -145,6 +145,54 @@
     "think-q.webp": "1483119556fac5802d6a66d8e183395d69e2964d67c9902fb0d4012d6ad3edbd"
    },
    "size": 891824
+  },
+  {
+   "id": "ninja",
+   "name": "忍者",
+   "revision": 1,
+   "spec": 2,
+   "added": "2026-12-31",
+   "min_extension": "0.9.0",
+   "width": 520,
+   "height": 751,
+   "lines": {
+    "done": [
+     "任務完了。答えが出たでござる",
+     "ニンッ、しかと調べてお答えいたす",
+     "お待たせいたした。答えはここに"
+    ],
+    "proud": [
+     "見事なコードが書けたでござる",
+     "忍法・コード書きの術、成功！"
+    ],
+    "sad": [
+     "うまく伝わったでござろうか…",
+     "此度の術は、少々未熟であった…"
+    ],
+    "news": [
+     "新たな仲間が里に来たでござる",
+     "密書でござる。新しい仲間が参った"
+    ]
+   },
+   "base": "characters/ninja/1/",
+   "files": {
+    "face-happy.png": "b0fb84e1a26cd39b4676b51dac907acbd7125ee5ce477372dcd4776f15fa667d",
+    "face-idle.png": "918dc12352100bd4ff326a1512f38b7320bc9ee958f6af16b6cc8eafaf59bf6a",
+    "face-proud.png": "ee8954fc2452ffb25544a8ad1f06133b061390b134c453bb6853e0633b36d9a9",
+    "face-sad.png": "a8f6a7a51dfdbbf06fe20619e255b0e9594510399e4ef60e047e22c0c0a0cedf",
+    "happy.webp": "631937258b6fbfb1b7feb47e767d97b2fb947c04ac763ced63e3b79af214518b",
+    "idle-blink.webp": "5e16eb3056b0162c151eb2130524836156154a72a92c9e51f2a16213c6cf125e",
+    "idle.webp": "e740b4959cf2d19ad03025a8e7540a3983d0dae882fec16613489812473bdfef",
+    "proud-blink.webp": "b91c53756a508cbfc657fe2ba789f5a5d305aa6dc7967154d7bf11988bb3572b",
+    "proud.webp": "a3c3101540ed58b5c0f051d406608ddfb3b45fd33f7ac1185a2a946c5f0b8c15",
+    "sad-blink.webp": "1e5fe4e5abab5deb532aa42088f44ac333972d93b91d1de690b2250de61d3184",
+    "sad.webp": "71d764547975c58464d81032ab7504cf6516253aac66501d82a26fa92c1cd5c9",
+    "think-dots-blink.webp": "e5127f708532293d0072642dae3a40be89c3915507b943521706a623a7b24e4a",
+    "think-dots.webp": "a7fd59ae415a60649fa637408caf52240d44d60c3f6f9d9a1d14ee60c94a5e02",
+    "think-q-blink.webp": "fc6f19fb59532ec194aa1ae018af1b77279d97889171ff0abf799785c1a67b11",
+    "think-q.webp": "fd15d95f6776ae059cd6116c695422378b190eb337a0f55bf188f4cc01803d54"
+   },
+   "size": 848753
   },
   {
    "id": "nun",
