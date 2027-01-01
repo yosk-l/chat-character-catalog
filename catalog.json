@@ -1,6 +1,6 @@
 {
  "catalog": 1,
- "updated": "2026-12-31T18:44:33Z",
+ "updated": "2027-01-01T03:52:35Z",
  "characters": [
   {
    "id": "fairy",
@@ -648,6 +648,78 @@
     "think-q.webp": "856e57ec47ddb0cbc52507c61b96ecc71fdd5ee7c48dd6cadbb15c07b166e894"
    },
    "size": 611507
+  },
+  {
+   "id": "class-rep",
+   "name": "学級委員長",
+   "revision": 3,
+   "spec": 2,
+   "added": "2027-01-01",
+   "min_extension": "0.9.0",
+   "width": 520,
+   "height": 854,
+   "lines": {
+    "done": [
+     "お待たせしました。答えをまとめました",
+     "きちんと調べて、お答えします",
+     "回答、ここに提出します"
+    ],
+    "proud": [
+     "規則正しい、きれいなコードが書けました",
+     "このコード、自信を持って提出します"
+    ],
+    "sad": [
+     "うまく伝わったでしょうか…すみません",
+     "説明が足りなかったら、ごめんなさい…"
+    ],
+    "news": [
+     "お知らせです。新しいクラスメイトが来ました",
+     "新しいクラスメイトです。みなさん仲良くしましょう"
+    ]
+   },
+   "i18n": {
+    "en": {
+     "name": "Class Rep",
+     "lines": {
+      "done": [
+       "Thank you for waiting. I've put your answer together.",
+       "I looked it up properly. Here's my answer.",
+       "Submitting my answer now."
+      ],
+      "proud": [
+       "Neat, orderly code, just as it should be.",
+       "I'm submitting this code with confidence."
+      ],
+      "sad": [
+       "I hope that came across… I'm sorry.",
+       "Sorry if my explanation fell short…"
+      ],
+      "news": [
+       "Announcement: A new classmate has arrived.",
+       "We have a new classmate. Everyone, be nice!"
+      ]
+     }
+    }
+   },
+   "base": "characters/class-rep/3/",
+   "files": {
+    "face-happy.png": "e3b6e9dcf397d5d22b302e80c08c829e8bae115734b89222b70ad7175d7bbecb",
+    "face-idle.png": "5f61681eb2b1b3f8572e61218be4dee07f34b988c759a37b86631a7e595493ad",
+    "face-proud.png": "1bf6d0c8038371c353ffd961938a245fee3b2a41a1a021bac6406a04e65ab255",
+    "face-sad.png": "a5ed9428f070b393a3973607c1b6097fa75761410f46bffce8fdbc9c2b73dc84",
+    "happy.webp": "d573de673f79adfffd18ceb4a2a091e596c504c819862987662f64f1ddc98178",
+    "idle-blink.webp": "98c67c132e55247c27bb04417051ebb5755f8297be88bbe42ffb16ffc045c48b",
+    "idle.webp": "f04e9501759e1e399c58a2b68b8cfae053589633fd6c4d37b984fc1713e9e313",
+    "proud-blink.webp": "a19fd772c501e21faf0b090b7040c13840f45d76ae86a7639ca3fe927c1e36b3",
+    "proud.webp": "8f47485adeda949efcb9d552f5a5b86377df6d508eb271db3561d48e2b9206e5",
+    "sad-blink.webp": "21bc6908c08a77d9c23e65c892241d580bda962fd6b3bf3f3d7c3a765d94b192",
+    "sad.webp": "6d7dd64b6301634a263b827d70629e84d59a8021e33c40a5f1d9d4e4bf097ab0",
+    "think-dots-blink.webp": "634a16b7e545626c7fce09e5efbb4d75c83c5d6b4d7ee868f1f8d509c0a719c9",
+    "think-dots.webp": "91dcb71c4b70a132942767c386e1bca84965aac0d99ea828f99dcf2cca0e7441",
+    "think-q-blink.webp": "eea7c26d08de2a467426783007b0538dacef33b13b88111dcc82928217662000",
+    "think-q.webp": "a4564b85e5c3bf60f229c763910ca0ef50bb8d5adc45e1ce7385ad7732a4a9df"
+   },
+   "size": 919536
   }
  ]
 }
