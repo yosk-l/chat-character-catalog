@@ -1,11 +1,11 @@
 {
  "catalog": 1,
- "updated": "2027-01-01T03:52:35Z",
+ "updated": "2027-01-01T16:37:30Z",
  "characters": [
   {
    "id": "fairy",
    "name": "妖精",
-   "revision": 5,
+   "revision": 6,
    "spec": 2,
    "added": "2026-12-31",
    "min_extension": "0.9.0",
@@ -19,11 +19,11 @@
     ],
     "proud": [
      "えへへ、きれいなコードが咲いたよ！",
-     "見て見て、自信作のコードだよ♪"
+     "きらきらのコード、できちゃった♪"
     ],
     "sad": [
-     "うまく伝わったかなぁ…",
-     "ちょっぴり自信ないかも…"
+     "お返事、風に飛ばされてないかなぁ…",
+     "羽がしゅんってなっちゃった…"
     ],
     "news": [
      "わぁ、新しいお友だちが来たよ♪",
@@ -41,11 +41,11 @@
       ],
       "proud": [
        "Hehe, some pretty code just bloomed!",
-       "Look, look! Code I'm proud of ♪"
+       "I made some sparkly code ♪"
       ],
       "sad": [
-       "I wonder if that came across…",
-       "I'm not so sure about this one…"
+       "I hope my answer didn't blow away…",
+       "My wings are drooping a little…"
       ],
       "news": [
        "Wow, a new friend is here ♪",
@@ -54,7 +54,7 @@
      }
     }
    },
-   "base": "characters/fairy/5/",
+   "base": "characters/fairy/6/",
    "files": {
     "face-happy.png": "d1452fafa10c949ee7b188e2989659d25adbfa8f1c2d13c405b3af5f44eb06d6",
     "face-idle.png": "48256a93d9c55ede4975b1cb3d6be01ca975896825f8cc9b02ee743fd224b7f2",
@@ -77,7 +77,7 @@
   {
    "id": "knight",
    "name": "騎士",
-   "revision": 7,
+   "revision": 8,
    "spec": 2,
    "added": "2026-12-31",
    "min_extension": "0.9.0",
@@ -95,7 +95,7 @@
     ],
     "sad": [
      "お役に立てたでしょうか…",
-     "うまくお伝えできたでしょうか…"
+     "報告が不十分だったかもしれません…"
     ],
     "news": [
      "ご報告です！新たな仲間が着任しました！",
@@ -117,7 +117,7 @@
       ],
       "sad": [
        "I hope I was of service…",
-       "I hope I conveyed that well…"
+       "My report may have fallen short…"
       ],
       "news": [
        "Attention! A new ally has reported for duty!",
@@ -126,7 +126,7 @@
      }
     }
    },
-   "base": "characters/knight/7/",
+   "base": "characters/knight/8/",
    "files": {
     "face-happy.png": "2d04587069adacca13c2ed4fc7cd2bd7428e94c38f2d1b566245cf1ec0f5c209",
     "face-idle.png": "047589d7665c888f5f5cccdf93b3d631bc0886e127477c9a65c8bf7ede9dca40",
@@ -149,7 +149,7 @@
   {
    "id": "miko",
    "name": "巫女",
-   "revision": 5,
+   "revision": 6,
    "spec": 2,
    "added": "2026-12-31",
    "min_extension": "0.9.0",
@@ -166,8 +166,8 @@
      "会心のコードです。ご利益ありますように"
     ],
     "sad": [
-     "うまくお伝えできたでしょうか…",
-     "少し、自信がありません…"
+     "よいご縁が結べたでしょうか…",
+     "まだまだ修行が足りませんね…"
     ],
     "news": [
      "新しいご縁がありましたよ",
@@ -180,7 +180,7 @@
      "lines": {
       "done": [
        "Thank you for waiting. Your reply is ready.",
-       "There, it's all done.",
+       "Here you go. It is all ready.",
        "I answered with all my heart."
       ],
       "proud": [
@@ -188,8 +188,8 @@
        "My finest code. May it bring you good fortune."
       ],
       "sad": [
-       "I hope I explained that well…",
-       "I'm not quite sure about this…"
+       "I hope my words found their way to you…",
+       "I still have much to learn…"
       ],
       "news": [
        "We've been blessed with a new bond.",
@@ -198,7 +198,7 @@
      }
     }
    },
-   "base": "characters/miko/5/",
+   "base": "characters/miko/6/",
    "files": {
     "face-happy.png": "f8f94740eb0fd7b7aca2f5d7343d3c85b42efd6491f4be5996db98ea29ba3f42",
     "face-idle.png": "5c6c737b967abc3f444530b6cb8f1474e88f880be22384743023d0d3f3355346",
@@ -221,7 +221,7 @@
   {
    "id": "ninja",
    "name": "忍者",
-   "revision": 2,
+   "revision": 3,
    "spec": 2,
    "added": "2026-12-31",
    "min_extension": "0.9.0",
@@ -234,7 +234,7 @@
      "お待たせいたした。答えはここに"
     ],
     "proud": [
-     "見事なコードが書けたでござる",
+     "コードを書き上げたでござる",
      "忍法・コード書きの術、成功！"
     ],
     "sad": [
@@ -256,7 +256,7 @@
        "Forgive the wait. The answer lies here."
       ],
       "proud": [
-       "Splendid code, indeed.",
+       "My jutsu made this great code.",
        "Secret art: Code Writing Jutsu, success!"
       ],
       "sad": [
@@ -270,7 +270,7 @@
      }
     }
    },
-   "base": "characters/ninja/2/",
+   "base": "characters/ninja/3/",
    "files": {
     "face-happy.png": "b0fb84e1a26cd39b4676b51dac907acbd7125ee5ce477372dcd4776f15fa667d",
     "face-idle.png": "918dc12352100bd4ff326a1512f38b7320bc9ee958f6af16b6cc8eafaf59bf6a",
@@ -293,7 +293,7 @@
   {
    "id": "nun",
    "name": "シスター",
-   "revision": 3,
+   "revision": 4,
    "spec": 2,
    "added": "2026-12-31",
    "min_extension": "0.9.0",
@@ -310,7 +310,7 @@
      "自信のあるコードです。お役に立てますように"
     ],
     "sad": [
-     "うまくお伝えできたでしょうか…",
+     "伝わりますように、と祈っています…",
      "少し、自信がありません…"
     ],
     "news": [
@@ -332,7 +332,7 @@
        "I have faith in this code. May it serve you well."
       ],
       "sad": [
-       "I hope I explained that well…",
+       "I'm praying that came across…",
        "I'm not quite sure about this…"
       ],
       "news": [
@@ -342,7 +342,7 @@
      }
     }
    },
-   "base": "characters/nun/3/",
+   "base": "characters/nun/4/",
    "files": {
     "face-happy.png": "d0e5b729be0637e37d08669010a01a33b3eef5a798bb071bc07751e87ef29e61",
     "face-idle.png": "aac39a5ceae419b2df09dc1d6e0250ee101228b59d6080c153e91ccda5246b6e",
@@ -365,7 +365,7 @@
   {
    "id": "nurse",
    "name": "ナース",
-   "revision": 3,
+   "revision": 4,
    "spec": 2,
    "added": "2026-12-31",
    "min_extension": "0.9.0",
@@ -382,7 +382,7 @@
      "診断結果、とっても元気なコードです！"
     ],
     "sad": [
-     "うまくお伝えできたでしょうか…",
+     "お薬の説明、わかりにくかったでしょうか…",
      "ちょっと自信がないかもです…"
     ],
     "news": [
@@ -404,7 +404,7 @@
        "Diagnosis: your code is in great health!"
       ],
       "sad": [
-       "I hope I explained that well…",
+       "Was that explanation hard to swallow…?",
        "I might not be so sure about this…"
       ],
       "news": [
@@ -414,7 +414,7 @@
      }
     }
    },
-   "base": "characters/nurse/3/",
+   "base": "characters/nurse/4/",
    "files": {
     "face-happy.png": "0e40601b3ede048c796173b03e013eab5d005c14e838875cbd8a9e315aeefdaa",
     "face-idle.png": "c26b9b062bf3285176a0e56c5f0cdbae33a27192b2996e8eba79a4b71288783d",
@@ -437,7 +437,7 @@
   {
    "id": "samurai",
    "name": "侍",
-   "revision": 3,
+   "revision": 4,
    "spec": 2,
    "added": "2026-12-31",
    "min_extension": "0.9.0",
@@ -472,7 +472,7 @@
        "My reply is ready. Examine it well."
       ],
       "proud": [
-       "A razor-sharp code, well written.",
+       "Razor-sharp code, well written.",
        "A masterful stroke of the blade—I mean, of code."
       ],
       "sad": [
@@ -486,7 +486,7 @@
      }
     }
    },
-   "base": "characters/samurai/3/",
+   "base": "characters/samurai/4/",
    "files": {
     "face-happy.png": "cc8831bf964c9ce26d38732c2c37b06c498198f5b9df8fdee5ed112e7ac392de",
     "face-idle.png": "bfc0df5c7e5f95fff324b42fda655aadc2d5183fb159025cdba645946d675259",
@@ -509,7 +509,7 @@
   {
    "id": "witch",
    "name": "魔女",
-   "revision": 5,
+   "revision": 6,
    "spec": 2,
    "added": "2026-12-31",
    "min_extension": "0.9.0",
@@ -523,7 +523,7 @@
     ],
     "proud": [
      "ふふん、いいコードが煮えましたよ",
-     "年の功ってやつですよ、ほっほっ"
+     "年の功ってやつですよ、ひっひっ"
     ],
     "sad": [
      "あらまぁ、うまく伝わったかしらねぇ…",
@@ -558,7 +558,7 @@
      }
     }
    },
-   "base": "characters/witch/5/",
+   "base": "characters/witch/6/",
    "files": {
     "face-happy.png": "1aa91c08f6ce7c401903e5325e31d9cf3bbf286c9839df57d3426395959d6181",
     "face-idle.png": "4445515fe47cadeb2a1493e86cd0f53bfa4d622a250b18330d3629e5485b0c93",
@@ -581,7 +581,7 @@
   {
    "id": "wolf",
    "name": "オオカミ",
-   "revision": 4,
+   "revision": 5,
    "spec": 2,
    "added": "2026-12-31",
    "min_extension": "0.9.0",
@@ -598,7 +598,7 @@
      "ふふん、いい感じのコードでしょ？"
     ],
     "sad": [
-     "うまく伝わったかな…くぅん",
+     "伝わったかな…しっぽが下がっちゃう",
      "ちょっと迷子になっちゃったかも…"
     ],
     "news": [
@@ -616,11 +616,11 @@
        "Found it! Have a read."
       ],
       "proud": [
-       "My code turned out great! Praise me!",
+       "My code turned out great! Head pats, please!",
        "Hehe, pretty good code, right?"
       ],
       "sad": [
-       "Did that make sense…? *whimper*",
+       "Did that make sense…? My tail's drooping…",
        "I think I got a little lost…"
       ],
       "news": [
@@ -630,7 +630,7 @@
      }
     }
    },
-   "base": "characters/wolf/4/",
+   "base": "characters/wolf/5/",
    "files": {
     "face-happy.png": "968d1e2c32779ba10d610523a0c6e2f2538508fdb59e938fe14259abc0c4f304",
     "face-idle.png": "6430cdd7b8713cb8de987b165aab9d809d3631389e0ed14f431e7a621e21d6a4",
@@ -652,7 +652,7 @@
   {
    "id": "class-rep",
    "name": "学級委員長",
-   "revision": 3,
+   "revision": 4,
    "spec": 2,
    "added": "2027-01-01",
    "min_extension": "0.9.0",
@@ -696,12 +696,12 @@
       ],
       "news": [
        "Announcement: A new classmate has arrived.",
-       "We have a new classmate. Everyone, be nice!"
+       "We have a new classmate. Let's all get along!"
       ]
      }
     }
    },
-   "base": "characters/class-rep/3/",
+   "base": "characters/class-rep/4/",
    "files": {
     "face-happy.png": "e3b6e9dcf397d5d22b302e80c08c829e8bae115734b89222b70ad7175d7bbecb",
     "face-idle.png": "5f61681eb2b1b3f8572e61218be4dee07f34b988c759a37b86631a7e595493ad",
