@@ -1,6 +1,6 @@
 {
  "catalog": 1,
- "updated": "2027-01-01T16:37:30Z",
+ "updated": "2027-01-02T15:25:29Z",
  "characters": [
   {
    "id": "fairy",
@@ -720,6 +720,361 @@
     "think-q.webp": "a4564b85e5c3bf60f229c763910ca0ef50bb8d5adc45e1ce7385ad7732a4a9df"
    },
    "size": 919536
+  },
+  {
+   "id": "octopus",
+   "name": "タコ",
+   "revision": 1,
+   "spec": 2,
+   "added": "2027-01-03",
+   "min_extension": "0.9.0",
+   "width": 520,
+   "height": 619,
+   "lines": {
+    "done": [
+     "8本の足で、お返事まとめたよ！",
+     "にゅるっと答えができたよ！",
+     "お待たせ！ 墨で書いたみたいにくっきりだよ"
+    ],
+    "proud": [
+     "8本の足でタイプしたコードだよ！",
+     "足がいっぱいあると、コードも早いんだ！"
+    ],
+    "sad": [
+     "うまく伝わったかな…墨をはいちゃいそう",
+     "顔が真っ赤…ちょっと自信ないや"
+    ],
+    "news": [
+     "海の底から、新しい仲間が来たよ！",
+     "にゅるにゅる〜、新しいおともだちだ！"
+    ]
+   },
+   "i18n": {
+    "en": {
+     "name": "Octopus",
+     "lines": {
+      "done": [
+       "I wrapped up your answer with all eight arms!",
+       "Squish! Your answer's ready!",
+       "Thanks for waiting! Clear as ink!"
+      ],
+      "proud": [
+       "I typed this code with eight arms!",
+       "More arms, faster code!"
+      ],
+      "sad": [
+       "Did that make sense…? I might squirt some ink…",
+       "My face is all red… not so sure about this."
+      ],
+      "news": [
+       "A new friend is here from the deep sea!",
+       "Wiggle wiggle~ a new friend!"
+      ]
+     }
+    }
+   },
+   "base": "characters/octopus/1/",
+   "files": {
+    "face-happy.png": "3a6e06a50dbdbb62f1738564aaff9f8ed9290d176abbd3b325afbbbe3aa628f6",
+    "face-idle.png": "f00f6556aa43fcb8b559d5fb80fd2b43bcff401e82b30d6b6b206fdcb9511f9d",
+    "face-proud.png": "e4f2a48f527f45b1b338fdaf3ce062a74c261707ac7b7729e36cfcc89563ebbf",
+    "face-sad.png": "688303003df7ae44ece54f0f19c59b0e906aa8d758acb0cde9f4cf671791a0b0",
+    "happy.webp": "617e5dc43e1e0dfb6174ee159dd3c105f5b701b272bcbd542965d2f0868f68cb",
+    "idle-blink.webp": "3973df2fce8f31f9d4f2dd23ea45f8d86659b63beca6b3855c493ff24c0f9524",
+    "idle.webp": "1625eb6f0334fec484105d04da9b8429b394f2fe771f48063f060d9892b03074",
+    "proud.webp": "fda6c6edd4de4e3634220aaffeb9b7e3c60eba7d34cd6ed427defc452d9dff62",
+    "sad-blink.webp": "5ba775add1d4ec8c3b73449b6a701af92f4cac115e85ee4b0ca6922c9f685d81",
+    "sad.webp": "dc4d062f7e5dcdf42b9c8161b62189d63c700befb60441297df130ec55a8c6bf",
+    "think-dots-blink.webp": "768dfdc63c2b51c90290407535a00cb955b960f3ee78be3504aece08d3b9442c",
+    "think-dots.webp": "f287d3a132d6b591cc25099ef78f2bde92b6ffd04569ad3705a7ab5e41a909e8",
+    "think-q-blink.webp": "68b5842cc3cabcdae7dafbc3968fbd43e31f8733ec2b857dae37500de596bb5d",
+    "think-q.webp": "2dd192c976adc8d2b0934d403e9bc954334711e1e337e32be7d88b792ea3c464"
+   },
+   "size": 582163
+  },
+  {
+   "id": "painter",
+   "name": "画家",
+   "revision": 2,
+   "spec": 2,
+   "added": "2027-01-03",
+   "min_extension": "0.9.0",
+   "width": 520,
+   "height": 742,
+   "lines": {
+    "done": [
+     "お待たせ！ 回答が描きあがったよ",
+     "ひと筆ずつ、ていねいに仕上げました",
+     "できたよ！ じっくり見ていってね"
+    ],
+    "proud": [
+     "会心のコードが描けたよ！",
+     "このコード、額に入れて飾りたいな"
+    ],
+    "sad": [
+     "うーん、今日は筆がのらなかったな…",
+     "ちょっと色を間違えたかも…ごめんね"
+    ],
+    "news": [
+     "新しいお友だちが来たよ！ さっそく描かなきゃ",
+     "アトリエに新しいお友だちが来たよ"
+    ]
+   },
+   "i18n": {
+    "en": {
+     "name": "Painter",
+     "lines": {
+      "done": [
+       "Here you go! Your answer is painted and ready.",
+       "I finished it, one careful stroke at a time.",
+       "All done! Take your time and enjoy it."
+      ],
+      "proud": [
+       "I painted a masterpiece of code!",
+       "This code deserves a frame on the wall."
+      ],
+      "sad": [
+       "Hmm, my brush just wasn't flowing today…",
+       "I may have mixed the wrong colors… Sorry."
+      ],
+      "news": [
+       "A new friend is here! I must paint them!",
+       "A new friend dropped by the studio."
+      ]
+     }
+    }
+   },
+   "base": "characters/painter/2/",
+   "files": {
+    "face-happy.png": "f53b2fdfa76eb0ff45d2c84f2cd001f1e2666bc4672ec025cbc7a5f05e6e75ad",
+    "face-idle.png": "5903568a0a0417bb2820398b271820a6895ff28edd3c1320d703d8b505f071c8",
+    "face-proud.png": "bb6da6149d59aa9d63b37a26a14ec52817a9ca08e2f10711b850c8b93c8232c4",
+    "face-sad.png": "5e55c22f2dfdd37d18ce087464a90be552f05f06a82ae28c37c70918007051ac",
+    "happy.webp": "293f5c04366eac8f917a721bc170087ddea87542258b3e0b747bc11904ee9fb1",
+    "idle-blink.webp": "bc0129d015a43475d2dd6080f254a91066a4d2f0bc1b7f207497320177ba1e50",
+    "idle.webp": "c9f5b26819ff06db85b1e35e444c64c5be3554361d40c75e4489ce861ca1dbe3",
+    "proud.webp": "d01e52dbdb5e75928f9ee2b090899b514e1fa996eb6423f4b06cbcf2566c1948",
+    "sad-blink.webp": "8325b636ff325cfb3ad79ea567d537afbffcbde21c9a1503b9d3e0a5d68b4dd7",
+    "sad.webp": "1cb546d970ded9987e87afe50f90b7fdfbe25dbb097952267470bc63f45e26ae",
+    "think-dots-blink.webp": "9d18ff51227524fd7fb6d2d9fbceb996a4a2cf530acba92c497e87d9d5732493",
+    "think-dots.webp": "5d86bb634e994a855fb5e62f1946f822e0cbaa08506e26ba0c8d431744b85f7e",
+    "think-q-blink.webp": "491d623b84b30d11436f7fcdff07dda601bc4312f7609a83048466d05b1152e7",
+    "think-q.webp": "ed2ff905cd8bf8ac68d43eb832369b466b82aa89043f7b280e2b511eba1ce0da"
+   },
+   "size": 734377
+  },
+  {
+   "id": "police-man",
+   "name": "警察官（男性）",
+   "revision": 1,
+   "spec": 2,
+   "added": "2027-01-03",
+   "min_extension": "0.9.0",
+   "width": 520,
+   "height": 909,
+   "lines": {
+    "done": [
+     "任務完了！ お返事をお届けします",
+     "ただいま到着！ 答えはこちらです",
+     "ピピーッ！ 回答、確保しました！"
+    ],
+    "proud": [
+     "本官の自信作のコードであります！",
+     "安全確認よし！ 自慢のコードです"
+    ],
+    "sad": [
+     "ご案内が不十分だったかもしれません…",
+     "本官、少し自信がありません…"
+    ],
+    "news": [
+     "新しい仲間が配属されました！",
+     "パトロール中に、新しい仲間を発見！"
+    ]
+   },
+   "i18n": {
+    "en": {
+     "name": "Patrol Officer",
+     "lines": {
+      "done": [
+       "Mission complete! Here's your answer.",
+       "Arriving now! Your answer is right here.",
+       "Beep beep! Answer secured!"
+      ],
+      "proud": [
+       "This code is my proudest work!",
+       "Safety check clear! I'm proud of this code."
+      ],
+      "sad": [
+       "My directions may not have been clear enough…",
+       "I'm not so confident about this one…"
+      ],
+      "news": [
+       "A new recruit just joined the force!",
+       "Spotted a new friend on patrol!"
+      ]
+     }
+    }
+   },
+   "base": "characters/police-man/1/",
+   "files": {
+    "face-happy.png": "d675f0d15d79ce235320b9ba9b0ae42087eb6820e57a4fb446afd67d6cc3cabe",
+    "face-idle.png": "222ccf074ad10bd70f7fbd85c72625d5636b151a9543f39a9bb8467c4e3426c8",
+    "face-proud.png": "8b9c6fdc6a9ffc9e130623eb976d0aec4053724347d8c16dcc02d0b880e5bd53",
+    "face-sad.png": "436dc7f52fa5af062ff2683221c91a068d02d25ac0a4d69b2d7eeaceceee443c",
+    "happy.webp": "9ba4f5c9cb7cb4b279f1de7f762b7d8b4bbd72b16ffcfc8ddb5f3fb16cbd26b1",
+    "idle-blink.webp": "d28f29828df0765be4a4e24597344fcf277bb70943c79fd1b1e6002cf92291ce",
+    "idle.webp": "bd30a3c87b02df49e0c98c27cf75666e7c62edc7cb5466a2766b3d7ea266ac7f",
+    "proud.webp": "e6413bc78f9f57556005bd49cac42578f679255d4777be8b500d4e319d54e92a",
+    "sad-blink.webp": "55b983aed6a46474b5c659c709a84b3fce45d0e79f088b4b2bef23fd3ec613cf",
+    "sad.webp": "549e6ce5e32043e385733a9221901128ae493b0e516e63d7cdd0f04369185930",
+    "think-dots-blink.webp": "b83b67e5505d483ce5163b4c88f8daf9ed4c6c97aa2f63f509e78e1ca2a34643",
+    "think-dots.webp": "2424a554a94bb7623e2ebf46e8f64ea8497bdf75b8dfc41c20895de4f6afd042",
+    "think-q-blink.webp": "eb60c5e6f89b7caefc469a416d1f5ac383007f2619c63597b322e70e9f7a759f",
+    "think-q.webp": "7cacd5cf8ad92d6807db9ab19edfcb7fd416eeea9891178e4edd5afb397e8a89"
+   },
+   "size": 699729
+  },
+  {
+   "id": "police-woman",
+   "name": "警察官（女性）",
+   "revision": 2,
+   "spec": 2,
+   "added": "2027-01-03",
+   "min_extension": "0.9.0",
+   "width": 520,
+   "height": 798,
+   "lines": {
+    "done": [
+     "お待たせしました！ 回答をお届けします",
+     "確認完了です。こちらが回答です",
+     "ご協力ありがとうございます。回答ができました"
+    ],
+    "proud": [
+     "コード、しっかり書き上げました！",
+     "規則どおり、きちんと書いたコードです"
+    ],
+    "sad": [
+     "申し訳ありません、力不足でした…",
+     "うまくお答えできず、すみません…"
+    ],
+    "news": [
+     "お知らせです！ 新しいお友だちが着任しました",
+     "新しいお友だちが来ましたよ。ごあいさつを！"
+    ]
+   },
+   "i18n": {
+    "en": {
+     "name": "Police Officer",
+     "lines": {
+      "done": [
+       "Thank you for waiting! Here's your answer.",
+       "All checked. Here is your answer.",
+       "Thanks for your cooperation. Your answer is ready."
+      ],
+      "proud": [
+       "I've written the code, solid and by the book!",
+       "Code written neatly, by the book."
+      ],
+      "sad": [
+       "I'm sorry, I fell short this time…",
+       "Sorry I couldn't answer that well…"
+      ],
+      "news": [
+       "Attention! A new friend has reported for duty.",
+       "A new friend is here. Let's say hello!"
+      ]
+     }
+    }
+   },
+   "base": "characters/police-woman/2/",
+   "files": {
+    "face-happy.png": "526aaf95124143279db20d7ca828488f5e51ac2e42171197263b8eb903971b0c",
+    "face-idle.png": "50f35e32ecd7f2cbf9ced921060d517612dd6ce24271ebd8e3a253726a3a3bc5",
+    "face-proud.png": "b300f2a81d5c6222873478abf2e267ff22c2bc2829e5ca6a5eedf62bc67ad89c",
+    "face-sad.png": "7b1d920ebbbc0d78cdd5419c8a7e04eb845699877b51c2488b5291fb0502732a",
+    "happy.webp": "a9b642f1d219acd6117b354d7e4f4df5492d100b4ebceecde4620f34cb40a8d8",
+    "idle-blink.webp": "246c5250027e8e32fe59afdfa4500fd7bf726f0a27d6212b5e41844495e8445e",
+    "idle.webp": "1b79f627fd2ab07068f796d16adcb27756e2ee657e3c0dfd7dc3b771a00144ce",
+    "proud.webp": "b1118631b90d23e8847b89369af0671cf20253d1e3f3156ad78eff4a9373e984",
+    "sad-blink.webp": "3597141ae0191117d7d2163b13fe3fda4a9f5b6252053619a238d12edd10a952",
+    "sad.webp": "a05cda1a670a2680e03076ca417209262e0dd91572e02f9f89e2bea6dd692345",
+    "think-dots-blink.webp": "9f8f46331b9c75cea4589ac9ba729ed0ce78d937b62192cd8597b8ed0d9207af",
+    "think-dots.webp": "a3139b913fc1ac1b09089dfff7b62f6da1298ed188ec3f5d3c4ed02c256704be",
+    "think-q-blink.webp": "8031c20c4d33d69561273b9b45461159288c632b71c90fc0556432125ea43011",
+    "think-q.webp": "0d4eab5a3070af6bf258a4d7e5bfc6578496eb9e2618f33df7b54776454ffd5a"
+   },
+   "size": 711385
+  },
+  {
+   "id": "poodle",
+   "name": "プードル",
+   "revision": 2,
+   "spec": 2,
+   "added": "2027-01-03",
+   "min_extension": "0.9.0",
+   "width": 520,
+   "height": 718,
+   "lines": {
+    "done": [
+     "くるんっ！ お返事できましたわ♪",
+     "ふわふわっと、答えをお届けです！",
+     "お待たせ！ ふわもこ仕上げですわ"
+    ],
+    "proud": [
+     "自慢のコードですわ。なでてもよくってよ",
+     "つやつやの毛並みみたいなコードです♪"
+    ],
+    "sad": [
+     "くぅん…うまく伝わったかしら",
+     "毛並みが乱れちゃった…自信ないですわ"
+    ],
+    "news": [
+     "あら、新しいお友だちがいらしたわ！",
+     "くんくん…新しい仲間の気配ですわ♪"
+    ]
+   },
+   "i18n": {
+    "en": {
+     "name": "Poodle",
+     "lines": {
+      "done": [
+       "Curl! Your answer is ready♪",
+       "Here it is, nice and fluffy!",
+       "Thanks for waiting! Freshly groomed answer!"
+      ],
+      "proud": [
+       "My finest code. You may pat me now.",
+       "Code as glossy as my curls♪"
+      ],
+      "sad": [
+       "Whimper… did that come across, I wonder?",
+       "My curls are a mess… I'm not so sure."
+      ],
+      "news": [
+       "My, my! A new friend has come calling!",
+       "Sniff sniff… I sense a new friend♪"
+      ]
+     }
+    }
+   },
+   "base": "characters/poodle/2/",
+   "files": {
+    "face-happy.png": "30cac9be59eaa2caf8146deff702b1e4d3b17d45b81595a0331f45d96612a393",
+    "face-idle.png": "52d46d7fb365029b22b37f9882c057e28ba97b6f51e9f4c5528b688fe38fcb7a",
+    "face-proud.png": "7cd9509a2df252b2549b5aa6df65c507a545b5d4d2409016ccb73acaa8c072d2",
+    "face-sad.png": "58f31e379e59679ae620bd96c38310c2a48ffae84b9f14494040f4ae31747c5f",
+    "happy.webp": "51649a1b129e52f24732dec9af8439002adc3bc30ecc297b788be90e9429e626",
+    "idle-blink.webp": "bd54ad5fe0c4d9ce34e77106e3c526b2d267a9785455e86bf9bc961adacd9a08",
+    "idle.webp": "fb33f933ff119a520a71cc50cda5675d7b44b5f6c7b46e1e0f415743ba4b5b54",
+    "proud.webp": "7d1b50ac775d3e977f8af0f48895ec55e41d006a5fa8ad2711384827622018ff",
+    "sad-blink.webp": "7457aa865da299e43432740b3e2553b4d91b3247def2e3b1a716671e5a832cbd",
+    "sad.webp": "0146c30d4eaf8273f97f032a4cc92f3f985a8e848c096cbb9ec9ebf3113e540c",
+    "think-dots-blink.webp": "1fb62c24d598de3cc52db8d1d2f4b0aa8b9c9d51fd0d4f93aba4b4cb5c9591c0",
+    "think-dots.webp": "ea0a6eb4e31b643cfdbb474b8c8bc7f0a21acdb769806817d6829e606b2904de",
+    "think-q-blink.webp": "9eccf21a9e71042150c1020fcb50b26f61c2e46a0bb7864962dbb8d99b6368ad",
+    "think-q.webp": "1a44dd8e340ccb198543c9ce8bafcd20e89f2e4937c4bfdc3d9ed61851fba7cc"
+   },
+   "size": 731263
   }
  ]
 }
